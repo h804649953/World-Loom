@@ -15,7 +15,7 @@ const dev=fs.existsSync(path.join(root,'docs/PROJECT.md'))
 copy(dev?'docs/THIRD_PARTY_NOTICES.md':'THIRD_PARTY_NOTICES.md','THIRD_PARTY_NOTICES.md')
 if(runtime)copy('docs/DSH.md','README.md')
 else{
- copy('docs/stage.png')
+ for(const name of ['stage','library','anchor','locate','workshop'])copy('docs/'+name+'.png')
  copy(dev?'docs/PROJECT.md':'README.md','README.md')
  fs.writeFileSync(path.join(output,'.gitattributes'),'* text=auto eol=lf\n*.png binary\n')
 }
