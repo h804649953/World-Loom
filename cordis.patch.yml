@@ -1,0 +1,4 @@
+- insert:
+    - id: world-loom
+      name: '@local/world-loom'
+      config: {}

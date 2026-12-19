@@ -1,0 +1,3317 @@
+{
+  "schema": "world-loom-icons@1",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-16",
+  "total": 123,
+  "grid": 24,
+  "pixelGrid": 12,
+  "style": "pixel",
+  "color": "currentColor",
+  "usage": "SVG 均为 24x24 像素风、fill=\"currentColor\"，直接 <img>/内联 SVG 或按 accent 着色；self-drawn 图标由 12x12 像素栅格放大为 24x24。",
+  "license": {
+    "upstream": "MIT (pixelarticons, Copyright (c) 2019 Gerrit Halfmann)",
+    "selfDrawn": "MIT (World Loom original icons, 2026)",
+    "licenseFile": "LICENSE-UPSTREAM",
+    "creditsFile": "CREDITS.md"
+  },
+  "sources": [
+    {
+      "name": "pixelarticons",
+      "version": "2.4.2",
+      "url": "https://github.com/halfmage/pixelarticons",
+      "homepage": "https://github.com/halfmage/pixelarticons#readme",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2019 Gerrit Halfmann",
+      "iconsUsed": 64
+    },
+    {
+      "name": "world-loom self-drawn",
+      "version": "1.0.0",
+      "url": "",
+      "license": "MIT",
+      "iconsUsed": 59,
+      "note": "12x12 像素栅格自绘，补齐配饰、区域、自然、道路、食物与建筑等域内类别"
+    }
+  ],
+  "groups": {
+    "inspiration": "灵感类型",
+    "lore": "设定类别",
+    "region": "区域类型",
+    "nature": "自然地理类型",
+    "layer": "空间层级",
+    "route": "道路类型",
+    "accessory": "人物配饰",
+    "content": "内容小类（食物/植物/物件）",
+    "world": "世界/故事功能图标"
+  },
+  "iconCounts": {
+    "total": 123,
+    "upstream": 64,
+    "selfDrawn": 59,
+    "generated": 0
+  },
+  "icons": [
+    {
+      "id": "character",
+      "file": "character.svg",
+      "name": "人物",
+      "keywords": [
+        "人物",
+        "角色",
+        "人",
+        "人物卡",
+        "角色卡",
+        "角色设定",
+        "character",
+        "person",
+        "pc",
+        "npc"
+      ],
+      "groups": [
+        "inspiration"
+      ],
+      "accent": "#d1668a",
+      "source": "pixelarticons",
+      "upstream": "human"
+    },
+    {
+      "id": "place",
+      "file": "place.svg",
+      "name": "地点",
+      "keywords": [
+        "地点",
+        "地方",
+        "位置",
+        "场所",
+        "场景",
+        "place",
+        "location",
+        "setting",
+        "spot"
+      ],
+      "groups": [
+        "inspiration"
+      ],
+      "accent": "#3d9a8b",
+      "source": "pixelarticons",
+      "upstream": "map-pin"
+    },
+    {
+      "id": "concept",
+      "file": "concept.svg",
+      "name": "概念",
+      "keywords": [
+        "概念",
+        "想法",
+        "点子",
+        "理念",
+        "创意",
+        "设定",
+        "idea",
+        "concept",
+        "theme",
+        "notion"
+      ],
+      "groups": [
+        "inspiration"
+      ],
+      "accent": "#7b6bd6",
+      "source": "pixelarticons",
+      "upstream": "lightbulb"
+    },
+    {
+      "id": "object",
+      "file": "object.svg",
+      "name": "物件",
+      "keywords": [
+        "物件",
+        "物品",
+        "道具",
+        "器物",
+        "东西",
+        "object",
+        "item",
+        "prop",
+        "thing"
+      ],
+      "groups": [
+        "inspiration"
+      ],
+      "accent": "#c08a3e",
+      "source": "pixelarticons",
+      "upstream": "box"
+    },
+    {
+      "id": "event",
+      "file": "event.svg",
+      "name": "事件",
+      "keywords": [
+        "事件",
+        "大事",
+        "事故",
+        "战斗",
+        "战役",
+        "婚礼",
+        "葬礼",
+        "节庆",
+        "event",
+        "incident",
+        "battle",
+        "war",
+        "affair"
+      ],
+      "groups": [
+        "inspiration"
+      ],
+      "accent": "#d97757",
+      "source": "pixelarticons",
+      "upstream": "calendar"
+    },
+    {
+      "id": "plot",
+      "file": "plot.svg",
+      "name": "情节",
+      "keywords": [
+        "情节",
+        "剧情",
+        "桥段",
+        "伏笔",
+        "反转",
+        "线索",
+        "plot",
+        "twist",
+        "storyline",
+        "hook",
+        "arc"
+      ],
+      "groups": [
+        "inspiration"
+      ],
+      "accent": "#c2557a",
+      "source": "pixelarticons",
+      "upstream": "git-branch"
+    },
+    {
+      "id": "atmosphere",
+      "file": "atmosphere.svg",
+      "name": "氛围",
+      "keywords": [
+        "氛围",
+        "气氛",
+        "情绪",
+        "基调",
+        "感觉",
+        "atmosphere",
+        "mood",
+        "tone",
+        "vibe",
+        "ambience"
+      ],
+      "groups": [
+        "inspiration"
+      ],
+      "accent": "#5e93c9",
+      "source": "pixelarticons",
+      "upstream": "sparkles"
+    },
+    {
+      "id": "rule",
+      "file": "rule.svg",
+      "name": "规则",
+      "keywords": [
+        "规则",
+        "法则",
+        "律法",
+        "法律",
+        "定律",
+        "契约",
+        "戒律",
+        "禁忌",
+        "rule",
+        "law",
+        "codex",
+        "pact",
+        "taboo"
+      ],
+      "groups": [
+        "inspiration",
+        "lore"
+      ],
+      "accent": "#4c7f6b",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "organization",
+      "file": "organization.svg",
+      "name": "组织",
+      "keywords": [
+        "组织",
+        "团体",
+        "协会",
+        "公会",
+        "社团",
+        "机构",
+        "学会",
+        "教团",
+        "organization",
+        "org",
+        "guild",
+        "order",
+        "society",
+        "institution"
+      ],
+      "groups": [
+        "inspiration"
+      ],
+      "accent": "#8b6f47",
+      "source": "pixelarticons",
+      "upstream": "users"
+    },
+    {
+      "id": "plant",
+      "file": "plant.svg",
+      "name": "植物",
+      "keywords": [
+        "植物",
+        "草木",
+        "植被",
+        "花草",
+        "作物",
+        "草药",
+        "森林",
+        "树",
+        "花",
+        "草",
+        "藤",
+        "苔",
+        "菌",
+        "plant",
+        "flora",
+        "vegetation",
+        "leaf"
+      ],
+      "groups": [
+        "lore",
+        "content"
+      ],
+      "accent": "#5f9b58",
+      "source": "pixelarticons",
+      "upstream": "leaf"
+    },
+    {
+      "id": "animal",
+      "file": "animal.svg",
+      "name": "动物",
+      "keywords": [
+        "动物",
+        "兽",
+        "野兽",
+        "生物",
+        "灵兽",
+        "坐骑",
+        "宠物",
+        "牲畜",
+        "animal",
+        "beast",
+        "creature",
+        "fauna"
+      ],
+      "groups": [
+        "lore",
+        "content"
+      ],
+      "accent": "#b7793f",
+      "source": "pixelarticons",
+      "upstream": "dog"
+    },
+    {
+      "id": "faction",
+      "file": "faction.svg",
+      "name": "势力",
+      "keywords": [
+        "势力",
+        "阵营",
+        "派系",
+        "帮派",
+        "门派",
+        "军团",
+        "旗",
+        "旗帜",
+        "faction",
+        "camp",
+        "clan",
+        "sect",
+        "party",
+        "banner"
+      ],
+      "groups": [
+        "lore"
+      ],
+      "accent": "#8a6fd1",
+      "source": "pixelarticons",
+      "upstream": "flag"
+    },
+    {
+      "id": "culture",
+      "file": "culture.svg",
+      "name": "文化",
+      "keywords": [
+        "文化",
+        "风俗",
+        "习俗",
+        "音乐",
+        "艺术",
+        "节日",
+        "礼仪",
+        "传统",
+        "信仰",
+        "culture",
+        "custom",
+        "tradition",
+        "music",
+        "art",
+        "festival"
+      ],
+      "groups": [
+        "lore"
+      ],
+      "accent": "#c56d8e",
+      "source": "pixelarticons",
+      "upstream": "music"
+    },
+    {
+      "id": "history",
+      "file": "history.svg",
+      "name": "历史",
+      "keywords": [
+        "历史",
+        "年代",
+        "纪年",
+        "编年",
+        "往事",
+        "史诗",
+        "考古",
+        "history",
+        "chronicle",
+        "era",
+        "age",
+        "legend"
+      ],
+      "groups": [
+        "lore"
+      ],
+      "accent": "#6f8299",
+      "source": "pixelarticons",
+      "upstream": "hourglass"
+    },
+    {
+      "id": "geography",
+      "file": "geography.svg",
+      "name": "地理",
+      "keywords": [
+        "地理",
+        "地形",
+        "地貌",
+        "气候",
+        "疆域",
+        "geography",
+        "terrain",
+        "landform",
+        "territory"
+      ],
+      "groups": [
+        "lore"
+      ],
+      "accent": "#3d9a8b",
+      "source": "pixelarticons",
+      "upstream": "earth"
+    },
+    {
+      "id": "road",
+      "file": "road.svg",
+      "name": "道路",
+      "keywords": [
+        "道路",
+        "路径",
+        "路线",
+        "路",
+        "通道",
+        "商道",
+        "驿道",
+        "road",
+        "path",
+        "route",
+        "way"
+      ],
+      "groups": [
+        "lore"
+      ],
+      "accent": "#8b7a63",
+      "source": "pixelarticons",
+      "upstream": "directions"
+    },
+    {
+      "id": "general",
+      "file": "general.svg",
+      "name": "总纲",
+      "keywords": [
+        "总纲",
+        "大纲",
+        "概览",
+        "总览",
+        "纲要",
+        "总则",
+        "章程",
+        "general",
+        "outline",
+        "overview",
+        "charter",
+        "principles"
+      ],
+      "groups": [
+        "lore"
+      ],
+      "accent": "#5e93c9",
+      "source": "pixelarticons",
+      "upstream": "article"
+    },
+    {
+      "id": "detail",
+      "file": "detail.svg",
+      "name": "细节",
+      "keywords": [
+        "细节",
+        "条目",
+        "琐事",
+        "注释",
+        "考据",
+        "detail",
+        "details",
+        "note",
+        "trivia",
+        "minutiae"
+      ],
+      "groups": [
+        "lore"
+      ],
+      "accent": "#8796a8",
+      "source": "pixelarticons",
+      "upstream": "search"
+    },
+    {
+      "id": "other",
+      "file": "other.svg",
+      "name": "其他",
+      "keywords": [
+        "其他",
+        "其它",
+        "杂项",
+        "别的",
+        "other",
+        "misc",
+        "miscellaneous",
+        "unknown"
+      ],
+      "groups": [
+        "lore"
+      ],
+      "accent": "#8796a8",
+      "source": "pixelarticons",
+      "upstream": "more-horizontal"
+    },
+    {
+      "id": "region-continent",
+      "file": "region-continent.svg",
+      "name": "大陆/大洲",
+      "keywords": [
+        "大陆",
+        "大洲",
+        "洲",
+        "陆块",
+        "大陆板块",
+        "continent",
+        "landmass",
+        "realm"
+      ],
+      "groups": [
+        "region"
+      ],
+      "accent": "#3d9a8b",
+      "source": "pixelarticons",
+      "upstream": "globe"
+    },
+    {
+      "id": "region-country",
+      "file": "region-country.svg",
+      "name": "国家",
+      "keywords": [
+        "国家",
+        "王国",
+        "帝国",
+        "联邦",
+        "邦国",
+        "公国",
+        "country",
+        "nation",
+        "kingdom",
+        "empire",
+        "state"
+      ],
+      "groups": [
+        "region"
+      ],
+      "accent": "#5b83c9",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "region-province",
+      "file": "region-province.svg",
+      "name": "省/州",
+      "keywords": [
+        "省",
+        "州",
+        "省份",
+        "行省",
+        "郡",
+        "领地",
+        "属地",
+        "行政区",
+        "province",
+        "state",
+        "county",
+        "prefecture",
+        "territory"
+      ],
+      "groups": [
+        "region"
+      ],
+      "accent": "#8a6fd1",
+      "source": "pixelarticons",
+      "upstream": "section"
+    },
+    {
+      "id": "region-city",
+      "file": "region-city.svg",
+      "name": "城市",
+      "keywords": [
+        "城市",
+        "城",
+        "城邦",
+        "都城",
+        "王都",
+        "城镇",
+        "聚落",
+        "港口城市",
+        "city",
+        "town",
+        "capital",
+        "metropolis"
+      ],
+      "groups": [
+        "region"
+      ],
+      "accent": "#c56d8e",
+      "source": "pixelarticons",
+      "upstream": "building-community"
+    },
+    {
+      "id": "region-district",
+      "file": "region-district.svg",
+      "name": "区/街区",
+      "keywords": [
+        "区",
+        "街区",
+        "城区",
+        "片区",
+        "坊",
+        "社区",
+        "辖区",
+        "district",
+        "ward",
+        "quarter",
+        "borough",
+        "block"
+      ],
+      "groups": [
+        "region"
+      ],
+      "accent": "#c2903f",
+      "source": "pixelarticons",
+      "upstream": "blocks"
+    },
+    {
+      "id": "region-street",
+      "file": "region-street.svg",
+      "name": "街道",
+      "keywords": [
+        "街道",
+        "街",
+        "街巷",
+        "巷",
+        "胡同",
+        "路",
+        "大道",
+        "地址",
+        "street",
+        "avenue",
+        "lane",
+        "alley",
+        "address"
+      ],
+      "groups": [
+        "region"
+      ],
+      "accent": "#6a9b55",
+      "source": "pixelarticons",
+      "upstream": "map-pin-home"
+    },
+    {
+      "id": "region-landmark",
+      "file": "region-landmark.svg",
+      "name": "地标",
+      "keywords": [
+        "地标",
+        "纪念碑",
+        "名胜",
+        "地标建筑",
+        "景点",
+        "landmark",
+        "monument",
+        "site",
+        "attraction"
+      ],
+      "groups": [
+        "region"
+      ],
+      "accent": "#b96a52",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "region-floor",
+      "file": "region-floor.svg",
+      "name": "楼层/房间",
+      "keywords": [
+        "楼层",
+        "房间",
+        "室内",
+        "地宫",
+        "楼层房间",
+        "floor",
+        "room",
+        "level",
+        "storey"
+      ],
+      "groups": [
+        "region"
+      ],
+      "accent": "#6f8299",
+      "source": "pixelarticons",
+      "upstream": "door-closed"
+    },
+    {
+      "id": "nature-forest",
+      "file": "nature-forest.svg",
+      "name": "森林",
+      "keywords": [
+        "森林",
+        "树林",
+        "丛林",
+        "林地",
+        "密林",
+        "forest",
+        "woods",
+        "jungle",
+        "grove"
+      ],
+      "groups": [
+        "nature"
+      ],
+      "accent": "#6a9b55",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "nature-desert",
+      "file": "nature-desert.svg",
+      "name": "沙漠/荒原",
+      "keywords": [
+        "沙漠",
+        "荒原",
+        "荒漠",
+        "戈壁",
+        "沙丘",
+        "desert",
+        "wasteland",
+        "wilderness",
+        "dune"
+      ],
+      "groups": [
+        "nature"
+      ],
+      "accent": "#c2903f",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "nature-sea",
+      "file": "nature-sea.svg",
+      "name": "海洋/湖泊",
+      "keywords": [
+        "海洋",
+        "湖泊",
+        "海",
+        "湖",
+        "水域",
+        "水系",
+        "海湾",
+        "群岛",
+        "sea",
+        "ocean",
+        "lake",
+        "water",
+        "coast"
+      ],
+      "groups": [
+        "nature"
+      ],
+      "accent": "#5b83c9",
+      "source": "pixelarticons",
+      "upstream": "waves"
+    },
+    {
+      "id": "nature-mountain",
+      "file": "nature-mountain.svg",
+      "name": "山脉",
+      "keywords": [
+        "山脉",
+        "山",
+        "山地",
+        "高原",
+        "山峰",
+        "丘陵",
+        "mountain",
+        "range",
+        "peak",
+        "highland",
+        "hill"
+      ],
+      "groups": [
+        "nature"
+      ],
+      "accent": "#6f8299",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "nature-wetland",
+      "file": "nature-wetland.svg",
+      "name": "沼泽",
+      "keywords": [
+        "沼泽",
+        "湿地",
+        "泥沼",
+        "泥潭",
+        "swamp",
+        "marsh",
+        "wetland",
+        "bog",
+        "mire"
+      ],
+      "groups": [
+        "nature"
+      ],
+      "accent": "#3d9a8b",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "nature-other",
+      "file": "nature-other.svg",
+      "name": "其他自然",
+      "keywords": [
+        "其他自然",
+        "自然地理",
+        "风景",
+        "野外",
+        "原野",
+        "草原",
+        "平原",
+        "自然",
+        "nature",
+        "wild",
+        "plain",
+        "grassland",
+        "landscape"
+      ],
+      "groups": [
+        "nature"
+      ],
+      "accent": "#8796a8",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "layer-surface",
+      "file": "layer-surface.svg",
+      "name": "地表",
+      "keywords": [
+        "地表",
+        "地面",
+        "地上",
+        "陆上",
+        "表层",
+        "地面层",
+        "surface",
+        "ground",
+        "overworld",
+        "land"
+      ],
+      "groups": [
+        "layer"
+      ],
+      "accent": "#5b83c9",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "layer-underground",
+      "file": "layer-underground.svg",
+      "name": "地下",
+      "keywords": [
+        "地下",
+        "地底",
+        "地宫",
+        "矿洞",
+        "洞窟",
+        "地下层",
+        "underground",
+        "subterranean",
+        "underdark",
+        "depths"
+      ],
+      "groups": [
+        "layer"
+      ],
+      "accent": "#6b5bd6",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "layer-sky",
+      "file": "layer-sky.svg",
+      "name": "天空/浮空",
+      "keywords": [
+        "天空",
+        "浮空",
+        "天上",
+        "空中",
+        "云端",
+        "浮空岛",
+        "sky",
+        "aerial",
+        "floating",
+        "cloud"
+      ],
+      "groups": [
+        "layer"
+      ],
+      "accent": "#5e93c9",
+      "source": "pixelarticons",
+      "upstream": "balloon"
+    },
+    {
+      "id": "layer-interior",
+      "file": "layer-interior.svg",
+      "name": "室内/楼层",
+      "keywords": [
+        "室内",
+        "楼层",
+        "房间",
+        "屋内",
+        "内部",
+        "建筑内部",
+        "interior",
+        "indoor",
+        "room",
+        "floor",
+        "inside"
+      ],
+      "groups": [
+        "layer"
+      ],
+      "accent": "#c2903f",
+      "source": "pixelarticons",
+      "upstream": "sofa"
+    },
+    {
+      "id": "layer-custom",
+      "file": "layer-custom.svg",
+      "name": "自定义",
+      "keywords": [
+        "自定义",
+        "自定义层",
+        "其他层级",
+        "自定",
+        "自定义空间",
+        "custom",
+        "other layer",
+        "user-defined"
+      ],
+      "groups": [
+        "layer"
+      ],
+      "accent": "#8796a8",
+      "source": "pixelarticons",
+      "upstream": "sliders-horizontal"
+    },
+    {
+      "id": "route-road",
+      "file": "route-road.svg",
+      "name": "道路",
+      "keywords": [
+        "道路",
+        "陆路",
+        "大路",
+        "小路",
+        "驿道",
+        "商道",
+        "山路",
+        "road",
+        "path",
+        "land route",
+        "highway"
+      ],
+      "groups": [
+        "route"
+      ],
+      "accent": "#8b7a63",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "route-water",
+      "file": "route-water.svg",
+      "name": "水路",
+      "keywords": [
+        "水路",
+        "航路",
+        "航线",
+        "河道",
+        "海路",
+        "运河",
+        "water route",
+        "sea route",
+        "river",
+        "canal",
+        "shipping lane"
+      ],
+      "groups": [
+        "route"
+      ],
+      "accent": "#3f7fb5",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "route-air",
+      "file": "route-air.svg",
+      "name": "航路",
+      "keywords": [
+        "航路",
+        "空中",
+        "飞行",
+        "航线",
+        "空路",
+        "飞艇",
+        "纸飞机",
+        "air route",
+        "airway",
+        "flight route",
+        "skyway",
+        "paper plane"
+      ],
+      "groups": [
+        "route"
+      ],
+      "accent": "#5e93c9",
+      "source": "pixelarticons",
+      "upstream": "send"
+    },
+    {
+      "id": "route-tunnel",
+      "file": "route-tunnel.svg",
+      "name": "地道",
+      "keywords": [
+        "地道",
+        "隧道",
+        "坑道",
+        "矿道",
+        "地下通道",
+        "tunnel",
+        "underground passage",
+        "catacomb"
+      ],
+      "groups": [
+        "route"
+      ],
+      "accent": "#7b6bd6",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "route-secret",
+      "file": "route-secret.svg",
+      "name": "密道",
+      "keywords": [
+        "密道",
+        "隐蔽通道",
+        "暗道",
+        "密径",
+        "秘密通道",
+        "secret",
+        "hidden passage",
+        "secret passage",
+        "smuggling route"
+      ],
+      "groups": [
+        "route"
+      ],
+      "accent": "#d97757",
+      "source": "pixelarticons",
+      "upstream": "eye-off"
+    },
+    {
+      "id": "route-other",
+      "file": "route-other.svg",
+      "name": "其他路线",
+      "keywords": [
+        "其他道路",
+        "其他路线",
+        "未知路径",
+        "捷径",
+        "传送",
+        "传送门",
+        "other route",
+        "misc path",
+        "shortcut",
+        "portal"
+      ],
+      "groups": [
+        "route"
+      ],
+      "accent": "#8796a8",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "crown",
+      "file": "crown.svg",
+      "name": "王冠",
+      "keywords": [
+        "王冠",
+        "王",
+        "国王",
+        "女王",
+        "皇帝",
+        "女皇",
+        "君主",
+        "王子",
+        "亲王",
+        "王储",
+        "加冕",
+        "皇冠",
+        "crown",
+        "king",
+        "queen",
+        "emperor",
+        "empress",
+        "monarch",
+        "prince"
+      ],
+      "groups": [
+        "accessory",
+        "content",
+        "world"
+      ],
+      "accent": "#e0a13a",
+      "source": "pixelarticons",
+      "upstream": "crown"
+    },
+    {
+      "id": "tiara",
+      "file": "tiara.svg",
+      "name": "后冠/公主冠",
+      "keywords": [
+        "后冠",
+        "公主冠",
+        "公主",
+        "王后",
+        "王妃",
+        "王子妃",
+        "皇女",
+        "皇后",
+        "郡主",
+        "太子妃",
+        "头冠",
+        "tiara",
+        "princess",
+        "queen consort",
+        "diadem"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#e8b84a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "circlet",
+      "file": "circlet.svg",
+      "name": "头环/额饰",
+      "keywords": [
+        "头环",
+        "额饰",
+        "发环",
+        "头饰",
+        "领地贵族",
+        "贵族",
+        "领主",
+        "公爵",
+        "伯爵",
+        "circlet",
+        "headband",
+        "coronet"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#d8a24a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "laurel",
+      "file": "laurel.svg",
+      "name": "月桂冠",
+      "keywords": [
+        "月桂",
+        "月桂冠",
+        "桂冠",
+        "花环",
+        "荣誉",
+        "冠军",
+        "胜者",
+        "laurel",
+        "wreath",
+        "garland",
+        "champion"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#6a9b55",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "graduation-cap",
+      "file": "graduation-cap.svg",
+      "name": "学士帽/博士帽",
+      "keywords": [
+        "学士帽",
+        "博士帽",
+        "方帽",
+        "学者",
+        "博士",
+        "教授",
+        "教师",
+        "老师",
+        "导师",
+        "学生",
+        "学徒",
+        "学士",
+        "硕士",
+        "书生",
+        "史官",
+        "书记",
+        "抄录员",
+        "档案",
+        "graduation cap",
+        "mortarboard",
+        "scholar",
+        "professor",
+        "teacher",
+        "student",
+        "academic",
+        "apprentice"
+      ],
+      "groups": [
+        "accessory",
+        "world"
+      ],
+      "accent": "#5b83c9",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "helmet",
+      "file": "helmet.svg",
+      "name": "头盔",
+      "keywords": [
+        "头盔",
+        "盔",
+        "骑士",
+        "守卫",
+        "侍卫",
+        "卫兵",
+        "士兵",
+        "战士",
+        "武将",
+        "将军",
+        "佣兵",
+        "圣骑士",
+        "禁卫",
+        "卫队",
+        "盔甲",
+        "helmet",
+        "knight",
+        "guard",
+        "soldier",
+        "warrior",
+        "paladin",
+        "mercenary"
+      ],
+      "groups": [
+        "accessory",
+        "content",
+        "world"
+      ],
+      "accent": "#8796a8",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "mage-hat",
+      "file": "mage-hat.svg",
+      "name": "法师帽",
+      "keywords": [
+        "法师帽",
+        "尖帽",
+        "巫师帽",
+        "法师",
+        "巫师",
+        "女巫",
+        "术士",
+        "魔法师",
+        "咒术师",
+        "占星师",
+        "炼金术士",
+        "萨满",
+        "mage hat",
+        "wizard hat",
+        "wizard",
+        "witch",
+        "sorcerer",
+        "warlock",
+        "magician",
+        "alchemist",
+        "shaman"
+      ],
+      "groups": [
+        "accessory",
+        "world"
+      ],
+      "accent": "#7b6bd6",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "hood",
+      "file": "hood.svg",
+      "name": "兜帽",
+      "keywords": [
+        "兜帽",
+        "风帽",
+        "头罩",
+        "隐士",
+        "修士",
+        "僧侣",
+        "僧人",
+        "和尚",
+        "游侠",
+        "猎人",
+        "隐者",
+        "hood",
+        "cowl",
+        "monk",
+        "hermit",
+        "friar",
+        "ranger"
+      ],
+      "groups": [
+        "accessory",
+        "world"
+      ],
+      "accent": "#8b6f47",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "veil",
+      "file": "veil.svg",
+      "name": "面纱",
+      "keywords": [
+        "面纱",
+        "头纱",
+        "罩纱",
+        "新娘",
+        "寡妇",
+        "神秘女子",
+        "女先知",
+        "神谕",
+        "veil",
+        "bridal veil",
+        "widow",
+        "oracle"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#b99ad0",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "bandana",
+      "file": "bandana.svg",
+      "name": "头巾/面巾",
+      "keywords": [
+        "头巾",
+        "面巾",
+        "蒙面巾",
+        "盗贼",
+        "刺客",
+        "盗匪",
+        "强盗",
+        "山贼",
+        "土匪",
+        "忍者",
+        "潜行者",
+        "密探",
+        "斥候",
+        "扒手",
+        "bandana",
+        "bandanna",
+        "assassin",
+        "thief",
+        "rogue",
+        "bandit",
+        "ninja",
+        "scout",
+        "spy"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#c2554a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "halo",
+      "file": "halo.svg",
+      "name": "光环",
+      "keywords": [
+        "光环",
+        "圣环",
+        "光轮",
+        "修女",
+        "牧师",
+        "神父",
+        "教士",
+        "主教",
+        "教皇",
+        "圣人",
+        "圣女",
+        "祭司",
+        "大祭司",
+        "神官",
+        "使徒",
+        "先知",
+        "圣徒",
+        "halo",
+        "nun",
+        "priest",
+        "priestess",
+        "bishop",
+        "pope",
+        "saint",
+        "cleric",
+        "pastor"
+      ],
+      "groups": [
+        "accessory",
+        "world"
+      ],
+      "accent": "#ffd166",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "mask",
+      "file": "mask.svg",
+      "name": "面具",
+      "keywords": [
+        "面具",
+        "假面",
+        "舞者",
+        "伶人",
+        "戏子",
+        "演员",
+        "戏剧",
+        "伪装者",
+        "千面",
+        "易容",
+        "瘟疫医生",
+        "蒙面人",
+        "mask",
+        "masquerade",
+        "actor",
+        "actress",
+        "dancer",
+        "performer",
+        "plague doctor"
+      ],
+      "groups": [
+        "accessory",
+        "world"
+      ],
+      "accent": "#c56d8e",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "eyepatch",
+      "file": "eyepatch.svg",
+      "name": "眼罩",
+      "keywords": [
+        "眼罩",
+        "独眼",
+        "独眼龙",
+        "海盗",
+        "船长",
+        "大副",
+        "eyepatch",
+        "eye patch",
+        "pirate",
+        "captain",
+        "one-eyed"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#6f8299",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "glasses",
+      "file": "glasses.svg",
+      "name": "眼镜",
+      "keywords": [
+        "眼镜",
+        "会计",
+        "账房",
+        "簿记员",
+        "图书管理员",
+        "律师",
+        "法官",
+        "医生",
+        "医师",
+        "大夫",
+        "工程师",
+        "发明家",
+        "机械师",
+        "钟表匠",
+        "制图师",
+        "天文学家",
+        "银行家",
+        "glasses",
+        "spectacles",
+        "accountant",
+        "clerk",
+        "librarian",
+        "lawyer",
+        "judge",
+        "doctor",
+        "physician",
+        "engineer",
+        "inventor",
+        "mechanic",
+        "cartographer",
+        "astronomer"
+      ],
+      "groups": [
+        "accessory",
+        "world"
+      ],
+      "accent": "#5e93c9",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "monocle",
+      "file": "monocle.svg",
+      "name": "单片眼镜",
+      "keywords": [
+        "单片眼镜",
+        "单边眼镜",
+        "绅士",
+        "收藏家",
+        "鉴定师",
+        "拍卖师",
+        "资本家",
+        "上流",
+        "monocle",
+        "gentleman",
+        "collector",
+        "connoisseur",
+        "appraiser",
+        "auctioneer",
+        "aristocrat"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#5e93c9",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "sunglasses",
+      "file": "sunglasses.svg",
+      "name": "墨镜",
+      "keywords": [
+        "墨镜",
+        "太阳镜",
+        "酷",
+        "黑超",
+        "sunglasses",
+        "shades"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#5e93c9",
+      "source": "pixelarticons",
+      "upstream": "sunglasses"
+    },
+    {
+      "id": "flower",
+      "file": "flower.svg",
+      "name": "花",
+      "keywords": [
+        "花",
+        "花朵",
+        "鲜花",
+        "花卉",
+        "花冠",
+        "花园",
+        "园丁",
+        "花匠",
+        "花农",
+        "德鲁伊",
+        "药师",
+        "草药师",
+        "药剂师",
+        "采药人",
+        "植物学家",
+        "花神",
+        "花仙",
+        "flower",
+        "blossom",
+        "bloom",
+        "gardener",
+        "druid",
+        "herbalist"
+      ],
+      "groups": [
+        "accessory",
+        "content",
+        "world"
+      ],
+      "accent": "#d1668a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "horns",
+      "file": "horns.svg",
+      "name": "犄角",
+      "keywords": [
+        "犄角",
+        "恶魔角",
+        "龙角",
+        "龙裔",
+        "恶魔",
+        "魔族",
+        "魔鬼",
+        "魔人",
+        "半魔",
+        "魔裔",
+        "龙人",
+        "蜥蜴人",
+        "牛头人",
+        "魔王",
+        "巨魔",
+        "食人魔",
+        "horns",
+        "demon",
+        "devil",
+        "fiend",
+        "dragonborn",
+        "dragonkin",
+        "tiefling",
+        "minotaur",
+        "ogre",
+        "oni"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#b96a52",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "antlers",
+      "file": "antlers.svg",
+      "name": "鹿角",
+      "keywords": [
+        "鹿角",
+        "枝角",
+        "精灵",
+        "树精",
+        "林精",
+        "鹿灵",
+        "鹿人",
+        "木灵",
+        "森灵",
+        "自然之子",
+        "森林之子",
+        "antlers",
+        "elf",
+        "elven",
+        "dryad",
+        "treant",
+        "forest spirit",
+        "stag",
+        "faun"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#8b6f47",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "wings",
+      "file": "wings.svg",
+      "name": "翅膀",
+      "keywords": [
+        "翅膀",
+        "羽翼",
+        "翼",
+        "天使",
+        "翼人",
+        "翼族",
+        "鸟人",
+        "羽人",
+        "天族",
+        "鹰身女妖",
+        "哈比",
+        "女武神",
+        "瓦尔基里",
+        "wings",
+        "winged",
+        "angel",
+        "seraph",
+        "harpy",
+        "valkyrie"
+      ],
+      "groups": [
+        "accessory",
+        "world"
+      ],
+      "accent": "#c9d4ea",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "beard",
+      "file": "beard.svg",
+      "name": "胡须",
+      "keywords": [
+        "胡须",
+        "胡子",
+        "长须",
+        "白须",
+        "大胡子",
+        "矮人",
+        "老者",
+        "老人",
+        "长老",
+        "贤者",
+        "铁匠",
+        "矿工",
+        "农夫",
+        "老农",
+        "渔夫",
+        "老渔夫",
+        "樵夫",
+        "老船夫",
+        "beard",
+        "bearded",
+        "dwarf",
+        "elder",
+        "old man",
+        "sage",
+        "smith",
+        "blacksmith",
+        "miner",
+        "farmer",
+        "fisherman"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#b9a58c",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "mustache",
+      "file": "mustache.svg",
+      "name": "八字胡",
+      "keywords": [
+        "八字胡",
+        "小胡子",
+        "管家",
+        "市长",
+        "议员",
+        "地主",
+        "会长",
+        "董事",
+        "商人",
+        "富商",
+        "旅店老板",
+        "酒馆老板",
+        "农场主",
+        "地产商",
+        "mustache",
+        "moustache",
+        "gentleman",
+        "butler",
+        "steward",
+        "mayor",
+        "councilor",
+        "landlord",
+        "merchant",
+        "innkeeper"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#8b6f47",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "plume",
+      "file": "plume.svg",
+      "name": "羽饰",
+      "keywords": [
+        "羽饰",
+        "羽毛",
+        "翎羽",
+        "羽毛笔",
+        "吟游诗人",
+        "诗人",
+        "火枪手",
+        "击剑手",
+        "plume",
+        "feather",
+        "quill",
+        "bard",
+        "poet",
+        "minstrel",
+        "musketeer",
+        "duelist"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#c9d4ea",
+      "source": "pixelarticons",
+      "upstream": "feather"
+    },
+    {
+      "id": "star",
+      "file": "star.svg",
+      "name": "星",
+      "keywords": [
+        "星",
+        "星星",
+        "星辰",
+        "星徽",
+        "星冠",
+        "星使",
+        "星灵",
+        "星之子",
+        "天选",
+        "神选",
+        "star",
+        "stars",
+        "starborn",
+        "celestial",
+        "chosen"
+      ],
+      "groups": [
+        "accessory",
+        "content",
+        "world"
+      ],
+      "accent": "#ffd166",
+      "source": "pixelarticons",
+      "upstream": "star"
+    },
+    {
+      "id": "earrings",
+      "file": "earrings.svg",
+      "name": "耳环",
+      "keywords": [
+        "耳环",
+        "耳坠",
+        "耳饰",
+        "贵妇",
+        "名媛",
+        "夫人",
+        "小姐",
+        "太太",
+        "歌姬",
+        "歌女",
+        "舞娘",
+        "交际花",
+        "老板娘",
+        "女主人",
+        "earrings",
+        "earring",
+        "lady",
+        "noblewoman",
+        "songstress",
+        "diva"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#e0a13a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "necklace",
+      "file": "necklace.svg",
+      "name": "项链",
+      "keywords": [
+        "项链",
+        "颈链",
+        "吊坠",
+        "贵女",
+        "千金",
+        "珠宝",
+        "珠宝商",
+        "necklace",
+        "pendant",
+        "heiress",
+        "jeweler"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#e0a13a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "scarf",
+      "file": "scarf.svg",
+      "name": "围巾",
+      "keywords": [
+        "围巾",
+        "披巾",
+        "旅人",
+        "旅行者",
+        "行商",
+        "商队",
+        "探险家",
+        "冒险者",
+        "登山者",
+        "信使",
+        "邮差",
+        "飞行员",
+        "车夫",
+        "马夫",
+        "游牧民",
+        "牧民",
+        "摆渡人",
+        "船夫",
+        "scarf",
+        "traveler",
+        "traveller",
+        "explorer",
+        "adventurer",
+        "messenger",
+        "courier",
+        "pilot",
+        "nomad"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#d97757",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "cape",
+      "file": "cape.svg",
+      "name": "披风",
+      "keywords": [
+        "披风",
+        "斗篷",
+        "披肩",
+        "英雄",
+        "勇者",
+        "救世主",
+        "吸血鬼",
+        "血族",
+        "侠客",
+        "剑客",
+        "大侠",
+        "革命者",
+        "领袖",
+        "cape",
+        "cloak",
+        "hero",
+        "vampire",
+        "nosferatu"
+      ],
+      "groups": [
+        "accessory",
+        "world"
+      ],
+      "accent": "#7b4fa0",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "scar",
+      "file": "scar.svg",
+      "name": "伤疤",
+      "keywords": [
+        "伤疤",
+        "疤痕",
+        "刀疤",
+        "疤",
+        "老兵",
+        "战伤",
+        "伤疤脸",
+        "scar",
+        "scars",
+        "battle scar"
+      ],
+      "groups": [
+        "accessory"
+      ],
+      "accent": "#d16657",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "crop",
+      "file": "crop.svg",
+      "name": "作物/麦穗",
+      "keywords": [
+        "作物",
+        "农作物",
+        "庄稼",
+        "麦",
+        "麦子",
+        "小麦",
+        "麦穗",
+        "稻",
+        "稻谷",
+        "谷物",
+        "粮食",
+        "谷仓",
+        "农田",
+        "农场",
+        "crop",
+        "wheat",
+        "grain",
+        "cereal",
+        "harvest",
+        "farm"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#e0a13a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "food",
+      "file": "food.svg",
+      "name": "食物/热汤",
+      "keywords": [
+        "食物",
+        "饭菜",
+        "餐",
+        "菜肴",
+        "料理",
+        "热汤",
+        "汤",
+        "炖菜",
+        "便当",
+        "美食",
+        "food",
+        "meal",
+        "dish",
+        "soup",
+        "stew",
+        "cuisine"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#d97757",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "fruit",
+      "file": "fruit.svg",
+      "name": "水果",
+      "keywords": [
+        "水果",
+        "果",
+        "果实",
+        "苹果",
+        "梨",
+        "桃",
+        "橙",
+        "橘",
+        "葡萄",
+        "樱桃",
+        "浆果",
+        "甜果",
+        "果篮",
+        "fruit",
+        "apple",
+        "pear",
+        "peach",
+        "orange",
+        "grape",
+        "berry"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#d1668a",
+      "source": "pixelarticons",
+      "upstream": "apple"
+    },
+    {
+      "id": "fish",
+      "file": "fish.svg",
+      "name": "鱼",
+      "keywords": [
+        "鱼",
+        "鱼类",
+        "鱼干",
+        "咸鱼",
+        "鱼获",
+        "捕鱼",
+        "渔获",
+        "fish",
+        "fishes",
+        "seafood"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#5e93c9",
+      "source": "pixelarticons",
+      "upstream": "fish"
+    },
+    {
+      "id": "meat",
+      "file": "meat.svg",
+      "name": "肉",
+      "keywords": [
+        "肉",
+        "肉类",
+        "肉食",
+        "火腿",
+        "肉干",
+        "烤肉",
+        "排骨",
+        "兽肉",
+        "meat",
+        "ham",
+        "roast",
+        "steak"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#c2554a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "herb",
+      "file": "herb.svg",
+      "name": "草药",
+      "keywords": [
+        "草药",
+        "药草",
+        "药材",
+        "香草",
+        "草药学",
+        "药圃",
+        "药园",
+        "herb",
+        "herbs",
+        "medicinal plant",
+        "spice"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#5f9b58",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "vegetable",
+      "file": "vegetable.svg",
+      "name": "蔬菜/胡萝卜",
+      "keywords": [
+        "蔬菜",
+        "青菜",
+        "胡萝卜",
+        "萝卜",
+        "菜园",
+        "菜地",
+        "vegetable",
+        "carrot",
+        "greens",
+        "produce"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#e08a3a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "mushroom",
+      "file": "mushroom.svg",
+      "name": "蘑菇",
+      "keywords": [
+        "蘑菇",
+        "菌",
+        "菌类",
+        "菌菇",
+        "真菌",
+        "灵芝",
+        "毒蘑菇",
+        "mushroom",
+        "fungus",
+        "toadstool",
+        "shroom"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#b7793f",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "bread",
+      "file": "bread.svg",
+      "name": "面包",
+      "keywords": [
+        "面包",
+        "面包房",
+        "烘焙",
+        "吐司",
+        "面团",
+        "面食",
+        "bread",
+        "loaf",
+        "bakery",
+        "bun"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#c08a3e",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "cake",
+      "file": "cake.svg",
+      "name": "蛋糕/糕点",
+      "keywords": [
+        "蛋糕",
+        "糕点",
+        "甜点",
+        "点心",
+        "甜品",
+        "布丁",
+        "派",
+        "月饼",
+        "cake",
+        "pastry",
+        "dessert",
+        "sweet",
+        "pudding",
+        "pie"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#d1668a",
+      "source": "pixelarticons",
+      "upstream": "cake"
+    },
+    {
+      "id": "drink",
+      "file": "drink.svg",
+      "name": "饮品/酒杯",
+      "keywords": [
+        "饮品",
+        "饮料",
+        "酒馆",
+        "酒杯",
+        "啤酒",
+        "麦酒",
+        "蜜酒",
+        "drink",
+        "drinks",
+        "beverage",
+        "mug",
+        "ale",
+        "beer",
+        "tavern",
+        "cup"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#c2903f",
+      "source": "pixelarticons",
+      "upstream": "mug"
+    },
+    {
+      "id": "wine",
+      "file": "wine.svg",
+      "name": "酒/酒瓶",
+      "keywords": [
+        "酒",
+        "酒瓶",
+        "葡萄酒",
+        "果酒",
+        "烈酒",
+        "陈酿",
+        "酒窖",
+        "wine",
+        "bottle",
+        "spirits",
+        "brew",
+        "vintage"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#8a4b6b",
+      "source": "pixelarticons",
+      "upstream": "bottle-wine"
+    },
+    {
+      "id": "tree",
+      "file": "tree.svg",
+      "name": "树",
+      "keywords": [
+        "树",
+        "树木",
+        "大树",
+        "古树",
+        "橡树",
+        "神树",
+        "树洞",
+        "树屋",
+        "tree",
+        "oak",
+        "wood",
+        "timber"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#5f9b58",
+      "source": "pixelarticons",
+      "upstream": "tree"
+    },
+    {
+      "id": "pine",
+      "file": "pine.svg",
+      "name": "松树/针叶树",
+      "keywords": [
+        "松树",
+        "松",
+        "针叶树",
+        "冷杉",
+        "云杉",
+        "柏树",
+        "松林",
+        "松果",
+        "pine",
+        "conifer",
+        "fir",
+        "spruce",
+        "evergreen"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#4c7f6b",
+      "source": "pixelarticons",
+      "upstream": "tree-pine"
+    },
+    {
+      "id": "mineral",
+      "file": "mineral.svg",
+      "name": "矿石",
+      "keywords": [
+        "矿石",
+        "矿物",
+        "矿",
+        "矿脉",
+        "矿洞",
+        "煤",
+        "铁矿",
+        "铜矿",
+        "银矿",
+        "盐矿",
+        "采石",
+        "ore",
+        "mineral",
+        "mine",
+        "quarry",
+        "rock"
+      ],
+      "groups": [
+        "content"
+      ],
+      "accent": "#6f8299",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "gem",
+      "file": "gem.svg",
+      "name": "宝石",
+      "keywords": [
+        "宝石",
+        "钻石",
+        "水晶",
+        "晶石",
+        "魔晶",
+        "玛瑙",
+        "翡翠",
+        "珠宝",
+        "gem",
+        "gems",
+        "diamond",
+        "crystal",
+        "jewel",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#5ec8e0",
+      "source": "pixelarticons",
+      "upstream": "diamond-gem"
+    },
+    {
+      "id": "potion",
+      "file": "potion.svg",
+      "name": "药水",
+      "keywords": [
+        "药水",
+        "药剂",
+        "魔药",
+        "炼金药水",
+        "灵药",
+        "丹药",
+        "药瓶",
+        "potion",
+        "elixir",
+        "brew",
+        "flask",
+        "alchemy"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#7b6bd6",
+      "source": "pixelarticons",
+      "upstream": "potion"
+    },
+    {
+      "id": "weapon",
+      "file": "weapon.svg",
+      "name": "武器/交叉刀剑",
+      "keywords": [
+        "武器",
+        "兵器",
+        "兵刃",
+        "军械",
+        "武装",
+        "weapon",
+        "weapons",
+        "arms",
+        "armament"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#8796a8",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "sword",
+      "file": "sword.svg",
+      "name": "剑",
+      "keywords": [
+        "剑",
+        "长剑",
+        "短剑",
+        "宝剑",
+        "佩剑",
+        "刀剑",
+        "剑术",
+        "sword",
+        "blade",
+        "rapier",
+        "longsword"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#9aa7bd",
+      "source": "pixelarticons",
+      "upstream": "sword"
+    },
+    {
+      "id": "axe",
+      "file": "axe.svg",
+      "name": "斧",
+      "keywords": [
+        "斧",
+        "斧头",
+        "战斧",
+        "手斧",
+        "伐木斧",
+        "axe",
+        "hatchet",
+        "battle axe",
+        "cleaver"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#9aa7bd",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "shield",
+      "file": "shield.svg",
+      "name": "盾",
+      "keywords": [
+        "盾",
+        "盾牌",
+        "护盾",
+        "防卫",
+        "守护",
+        "shield",
+        "buckler",
+        "guard"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c08a3e",
+      "source": "pixelarticons",
+      "upstream": "shield"
+    },
+    {
+      "id": "armor",
+      "file": "armor.svg",
+      "name": "护甲/胸甲",
+      "keywords": [
+        "护甲",
+        "盔甲",
+        "甲胄",
+        "铠甲",
+        "胸甲",
+        "armor",
+        "armour",
+        "cuirass",
+        "mail",
+        "plate"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#8796a8",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "book",
+      "file": "book.svg",
+      "name": "书",
+      "keywords": [
+        "书",
+        "书本",
+        "书籍",
+        "典籍",
+        "秘籍",
+        "魔法书",
+        "日记",
+        "日志",
+        "史书",
+        "book",
+        "books",
+        "tome",
+        "codex",
+        "journal"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c08a3e",
+      "source": "pixelarticons",
+      "upstream": "book-open"
+    },
+    {
+      "id": "key",
+      "file": "key.svg",
+      "name": "钥匙",
+      "keywords": [
+        "钥匙",
+        "钥",
+        "锁匙",
+        "秘钥",
+        "门钥",
+        "key",
+        "keys",
+        "keyhole"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#e0a13a",
+      "source": "pixelarticons",
+      "upstream": "key"
+    },
+    {
+      "id": "chest",
+      "file": "chest.svg",
+      "name": "宝箱",
+      "keywords": [
+        "宝箱",
+        "箱子",
+        "藏宝箱",
+        "储物箱",
+        "战利品",
+        "chest",
+        "treasure chest",
+        "trunk",
+        "loot"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c08a3e",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "coin",
+      "file": "coin.svg",
+      "name": "钱币",
+      "keywords": [
+        "钱币",
+        "金币",
+        "银币",
+        "铜币",
+        "硬币",
+        "钱",
+        "货币",
+        "财富",
+        "金币堆",
+        "coin",
+        "coins",
+        "gold",
+        "money",
+        "currency",
+        "treasure"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#e0a13a",
+      "source": "pixelarticons",
+      "upstream": "coins"
+    },
+    {
+      "id": "scroll",
+      "file": "scroll.svg",
+      "name": "卷轴",
+      "keywords": [
+        "卷轴",
+        "书卷",
+        "羊皮纸",
+        "檄文",
+        "诏书",
+        "手稿",
+        "古籍",
+        "scroll",
+        "scrolls",
+        "parchment",
+        "decree"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#d6c39a",
+      "source": "pixelarticons",
+      "upstream": "scroll-horizontal"
+    },
+    {
+      "id": "map",
+      "file": "map.svg",
+      "name": "地图",
+      "keywords": [
+        "地图",
+        "图纸",
+        "海图",
+        "藏宝图",
+        "地图集",
+        "map",
+        "atlas",
+        "chart",
+        "cartography"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c9b38a",
+      "source": "pixelarticons",
+      "upstream": "map"
+    },
+    {
+      "id": "compass",
+      "file": "compass.svg",
+      "name": "罗盘",
+      "keywords": [
+        "罗盘",
+        "指南针",
+        "司南",
+        "定向",
+        "航向",
+        "compass",
+        "navigation"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#e0a13a",
+      "source": "pixelarticons",
+      "upstream": "compass"
+    },
+    {
+      "id": "flame",
+      "file": "flame.svg",
+      "name": "火焰",
+      "keywords": [
+        "火焰",
+        "火",
+        "烈火",
+        "篝火",
+        "火光",
+        "火把",
+        "燃烧",
+        "flame",
+        "fire",
+        "blaze",
+        "ember",
+        "campfire"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#d97757",
+      "source": "pixelarticons",
+      "upstream": "fire"
+    },
+    {
+      "id": "moon",
+      "file": "moon.svg",
+      "name": "月亮",
+      "keywords": [
+        "月亮",
+        "月",
+        "月光",
+        "满月",
+        "新月",
+        "月夜",
+        "月神",
+        "双月",
+        "moon",
+        "lunar",
+        "crescent"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c9d4ea",
+      "source": "pixelarticons",
+      "upstream": "moon"
+    },
+    {
+      "id": "sun",
+      "file": "sun.svg",
+      "name": "太阳",
+      "keywords": [
+        "太阳",
+        "日光",
+        "烈日",
+        "黎明",
+        "日神",
+        "太阳历",
+        "sun",
+        "solar",
+        "daylight",
+        "dawn"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#ffd166",
+      "source": "pixelarticons",
+      "upstream": "sun"
+    },
+    {
+      "id": "cloud",
+      "file": "cloud.svg",
+      "name": "云",
+      "keywords": [
+        "云",
+        "云朵",
+        "云层",
+        "云雾",
+        "云海",
+        "cloud",
+        "clouds",
+        "sky"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#9fb4cc",
+      "source": "pixelarticons",
+      "upstream": "cloud"
+    },
+    {
+      "id": "water",
+      "file": "water.svg",
+      "name": "水滴",
+      "keywords": [
+        "水",
+        "水滴",
+        "露水",
+        "水源",
+        "泉水",
+        "雨水",
+        "水元素",
+        "water",
+        "drop",
+        "droplet",
+        "spring",
+        "rain"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#5e93c9",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "snow",
+      "file": "snow.svg",
+      "name": "雪/雪花",
+      "keywords": [
+        "雪",
+        "雪花",
+        "冰雪",
+        "风雪",
+        "寒冬",
+        "冰",
+        "结冰",
+        "snow",
+        "snowflake",
+        "ice",
+        "frost",
+        "winter"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#bfe3f5",
+      "source": "pixelarticons",
+      "upstream": "snowflake"
+    },
+    {
+      "id": "wind",
+      "file": "wind.svg",
+      "name": "风",
+      "keywords": [
+        "风",
+        "微风",
+        "狂风",
+        "季风",
+        "风元素",
+        "风神",
+        "wind",
+        "breeze",
+        "gust",
+        "gale"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#9fb4cc",
+      "source": "pixelarticons",
+      "upstream": "wind"
+    },
+    {
+      "id": "lightning",
+      "file": "lightning.svg",
+      "name": "闪电",
+      "keywords": [
+        "闪电",
+        "雷电",
+        "雷",
+        "雷击",
+        "雷暴",
+        "雷神",
+        "lightning",
+        "thunder",
+        "bolt",
+        "storm"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#ffd166",
+      "source": "pixelarticons",
+      "upstream": "zap"
+    },
+    {
+      "id": "tower",
+      "file": "tower.svg",
+      "name": "塔楼",
+      "keywords": [
+        "塔",
+        "塔楼",
+        "高塔",
+        "哨塔",
+        "瞭望塔",
+        "钟楼",
+        "灯塔",
+        "tower",
+        "watchtower",
+        "spire",
+        "lighthouse",
+        "bell tower"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#8796a8",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "castle",
+      "file": "castle.svg",
+      "name": "城堡",
+      "keywords": [
+        "城堡",
+        "城寨",
+        "要塞",
+        "堡垒",
+        "王城",
+        "宫殿",
+        "城墙",
+        "castle",
+        "fortress",
+        "citadel",
+        "keep",
+        "palace"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#8796a8",
+      "source": "pixelarticons",
+      "upstream": "castle"
+    },
+    {
+      "id": "house",
+      "file": "house.svg",
+      "name": "房屋",
+      "keywords": [
+        "房屋",
+        "房子",
+        "屋",
+        "住宅",
+        "小屋",
+        "家",
+        "民居",
+        "农舍",
+        "house",
+        "home",
+        "cottage",
+        "hut",
+        "residence"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c08a3e",
+      "source": "pixelarticons",
+      "upstream": "home"
+    },
+    {
+      "id": "cave",
+      "file": "cave.svg",
+      "name": "洞穴",
+      "keywords": [
+        "洞穴",
+        "洞",
+        "洞窟",
+        "山洞",
+        "岩洞",
+        "洞穴入口",
+        "石窟",
+        "cave",
+        "cavern",
+        "grotto",
+        "den"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#6f8299",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "bridge",
+      "file": "bridge.svg",
+      "name": "桥",
+      "keywords": [
+        "桥",
+        "桥梁",
+        "石桥",
+        "木桥",
+        "吊桥",
+        "栈桥",
+        "渡桥",
+        "bridge",
+        "viaduct",
+        "crossing"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#8b7a63",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "anchor",
+      "file": "anchor.svg",
+      "name": "锚",
+      "keywords": [
+        "锚",
+        "船锚",
+        "停泊",
+        "港口",
+        "码头",
+        "抛锚",
+        "anchor",
+        "harbor",
+        "port",
+        "mooring"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#8796a8",
+      "source": "pixelarticons",
+      "upstream": "anchor"
+    },
+    {
+      "id": "ship",
+      "file": "ship.svg",
+      "name": "船",
+      "keywords": [
+        "船",
+        "船只",
+        "帆船",
+        "大船",
+        "舰船",
+        "商船",
+        "船队",
+        "船帮",
+        "ship",
+        "boat",
+        "vessel",
+        "sailboat",
+        "fleet"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c08a3e",
+      "source": "pixelarticons",
+      "upstream": "ship"
+    },
+    {
+      "id": "skull",
+      "file": "skull.svg",
+      "name": "骷髅",
+      "keywords": [
+        "骷髅",
+        "头骨",
+        "骸骨",
+        "亡灵",
+        "死神",
+        "死亡",
+        "危险",
+        "剧毒",
+        "skull",
+        "skeleton",
+        "death",
+        "bone",
+        "undead"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c9d4ea",
+      "source": "pixelarticons",
+      "upstream": "skull"
+    },
+    {
+      "id": "lantern",
+      "file": "lantern.svg",
+      "name": "提灯/灯笼",
+      "keywords": [
+        "提灯",
+        "灯笼",
+        "灯",
+        "油灯",
+        "灯芯",
+        "灯楼",
+        "灯火",
+        "光明",
+        "lantern",
+        "lamp",
+        "light",
+        "torch",
+        "beacon"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#e0a13a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "tent",
+      "file": "tent.svg",
+      "name": "帐篷/营地",
+      "keywords": [
+        "帐篷",
+        "营地",
+        "营帐",
+        "野营",
+        "探险",
+        "驻扎",
+        "tent",
+        "camp",
+        "camping",
+        "campground"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#6a9b55",
+      "source": "pixelarticons",
+      "upstream": "tent"
+    },
+    {
+      "id": "temple",
+      "file": "temple.svg",
+      "name": "神殿/神庙",
+      "keywords": [
+        "神殿",
+        "神庙",
+        "寺庙",
+        "教堂",
+        "圣殿",
+        "祠堂",
+        "祭坛",
+        "修道院",
+        "temple",
+        "shrine",
+        "church",
+        "cathedral",
+        "sanctuary",
+        "altar"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#c9b38a",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "ruins",
+      "file": "ruins.svg",
+      "name": "遗迹/废墟",
+      "keywords": [
+        "遗迹",
+        "废墟",
+        "残垣",
+        "遗址",
+        "古迹",
+        "古墓",
+        "ruins",
+        "ruin",
+        "relics",
+        "ancient site"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#8b8f98",
+      "source": "self-drawn",
+      "upstream": null
+    },
+    {
+      "id": "ring",
+      "file": "ring.svg",
+      "name": "戒指",
+      "keywords": [
+        "戒指",
+        "指环",
+        "婚戒",
+        "魔法戒指",
+        "首饰",
+        "ring",
+        "band",
+        "jewelry"
+      ],
+      "groups": [
+        "content",
+        "world"
+      ],
+      "accent": "#e0a13a",
+      "source": "self-drawn",
+      "upstream": null
+    }
+  ]
+}
