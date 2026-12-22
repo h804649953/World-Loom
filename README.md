@@ -25,15 +25,15 @@
 
 - **交给 DSH**　复制下面这句话发送给 DSH，检查它给出的安装计划后再确认。
 
-  > 请帮我从 https://github.com/h804649953/World-Loom 安装织境插件，保留已有作品和配置，并告诉我怎样启用。
+  > 请帮我从 https://github.com/h804649953/kunkun2023 安装织境插件，保留已有作品和配置，并告诉我怎样启用。
 
 - **通过 Git 获取**　在准备长期存放插件的目录打开终端，执行下面的命令，再按下方第 2 步载入 World-Loom 目录。
 
   ```sh
-  git clone https://github.com/h804649953/World-Loom.git
+  git clone https://github.com/h804649953/kunkun2023.git World-Loom
   ```
 
-- **插件市场**　收录后可在 DSH 插件市场搜索「织境」或「World-Loom」，核对作者 h804649953 后安装。搜索不到时可用上面两种方式。
+- **插件市场**　收录后可在 DSH 插件市场搜索「织境」或「kunkun2023」，核对仓库信息 后安装。搜索不到时可用上面两种方式。
 
 ### 手动载入与启用
 
