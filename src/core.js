@@ -99,6 +99,26 @@ function normalizeEffectInput(world, ef) {
   return null
 }
 
+// Keep the first ordering until the author acknowledges the current one.
+function markTimeline(w,key,events,before,after) {
+  if(before===after)return
+  const people=new Set(events.flatMap(e=>[...(e.participantIds||[]),...(e.effects||[]).flatMap(x=>[x.characterId,x.from,x.to])]).filter(Boolean))
+  const chapters=w.chapters.filter(ch=>ch.content?.trim())
+  const related=chapters.filter(ch=>events.some(e=>e.chapterId===ch.id ||
+    (e.regionId&&ch.regionId===e.regionId) || (e.seriesId&&!e.chapterId&&e.seriesId===ch.seriesId) ||
+    (ch.worldAt!=null&&eventBucketOf(e)===Number(ch.worldAt))) || ch.characterIds?.some(id=>people.has(id)))
+  for(const ch of chapters){
+    const pending=Array.isArray(ch.timelineReview)?ch.timelineReview:[]
+    const prior=pending.find(x=>x.key===key)
+    if(!prior&&related.length&&!related.includes(ch))continue
+    const next=pending.filter(x=>x.key!==key)
+    const start=prior?.before??before
+    if(start!==after)next.push({key,before:start,after,scope:related.includes(ch)?'关联事件':'未找到明确关联 · 请判断是否涉及本章'})
+    ch.timelineReview=next
+    ch.timelineRevision=uid('tl')
+  }
+}
+
 export class WorldLoomCore {
   constructor({ dataDir, getLlm = () => null, getDefaultModel = () => null } = {}) {
     const base = dataDir || path.join(process.env.DSH_HOME || path.join(process.cwd(), '.dsh-world-loom'), 'world-loom')
@@ -895,7 +915,10 @@ export class WorldLoomCore {
   saveEvent({ worldId, item = {} } = {}) {
     return this.mutate((state) => {
       const w = requireWorld(state, worldId); const idx = item.id ? w.events.findIndex((e) => e.id === item.id) : -1
-      if (idx >= 0) { w.events[idx] = this.normalizeEvent(w, item, w.events[idx]); return { item: w.events[idx] } }
+      if (idx >= 0) {
+        const old=w.events[idx], updated=this.normalizeEvent(w,item,old)
+        if(old.at!==updated.at)markTimeline(w,'date:'+old.id,[old,updated],old.title+' · '+old.at+w.time.unit,updated.title+' · '+updated.at+w.time.unit)
+        w.events[idx]=updated; return { item: w.events[idx] } }
       const created = this.normalizeEvent(w, item, null); w.events.push(created); return { item: created }
     }, item.id ? '编辑事件' : '添加事件')
   }
@@ -918,6 +941,9 @@ export class WorldLoomCore {
       bucketEvents.forEach((e, i) => { if (chosenSet.has(e.id)) slotIndexes.push(i) })
       const nextOrder = [...bucketEvents]
       slotIndexes.forEach((slot, k) => { nextOrder[slot] = chosen[k] })
+      const changed=nextOrder.filter((e,i)=>e!==bucketEvents[i])
+      const sequence=list=>bucket+w.time.unit+' · '+list.map(e=>e.title).join(' → ')
+      if(changed.length)markTimeline(w,'order:'+bucket,changed,sequence(bucketEvents),sequence(nextOrder))
       nextOrder.forEach((e, i) => { e.seq = i; e.updatedAt = nowIso() })
       return { bucket, orderedIds: nextOrder.map((e) => e.id) }
     }, '调整事件顺序')
@@ -1472,6 +1498,11 @@ export class WorldLoomCore {
       case 'chapter.delete': return this.deleteChapter(args)
       case 'event.save': return this.saveEvent(args)
       case 'event.delete': return this.deleteEvent(args)
+      case 'timeline.ack': return this.mutate(state=>{
+        const ch=requireWorld(state,args.worldId).chapters.find(x=>x.id===args.chapterId)
+        if(!ch?.timelineReview?.length||!ch.timelineRevision||ch.timelineRevision!==args.revision)throw Error('事件已有更新，请刷新后重新核对')
+        ch.timelineReview=[];ch.timelineRevision=uid('tl')
+      },'确认时间线复核')
       case 'event.reorder': return this.reorderEvents(args)
       case 'analyze': return this.analyze(args)
       case 'conflict.ignore': return this.conflictIgnore(args)

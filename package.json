@@ -1,6 +1,6 @@
 {
   "name": "@local/world-loom",
-  "version": "3.3.2",
+  "version": "3.3.3",
   "license": "MIT",
   "private": true,
   "scripts": {"build":"node scripts/build-client.mjs","test":"node --test tests/*.test.mjs"},

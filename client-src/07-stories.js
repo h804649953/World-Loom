@@ -225,7 +225,7 @@ function StoryWorkshopPage() {
   const reorderEventGroup = async (ids) => {
     try {
       const res = await api('event.reorder', { worldId: world.id, ids })
-      applyResult(res); toast('事件编年顺序已调整；章节的叙述顺序不受影响（Ctrl+Z 可撤回）', 'success')
+      applyResult(res); toast(res.state?.worlds?.find(w=>w.id===world.id)?.chapters?.some(ch=>ch.timelineReview?.length)?'事件顺序已调整 · 请到故事工坊复核正文（Ctrl+Z 撤回）':'事件顺序已调整（Ctrl+Z 撤回）', 'success')
     } catch (err) { toast(err.message, 'error') }
   }
   const dropNleEvent = (group, targetId) => {
@@ -296,7 +296,7 @@ function StoryWorkshopPage() {
     },
       h('span', { className: 'wl-nav-chapter-order' }, String((Number(ch.order) || 0) + 1).padStart(2, '0')),
       h('span', { className: 'wl-nav-chapter-copy' },
-        h('span', { className: 'wl-nav-chapter-title' }, ch.title || '未命名章节'),
+        h('span', { className: 'wl-nav-chapter-title' }, ch.timelineReview?.length?'● 待复核 · ':'', ch.title || '未命名章节'),
         h('span', { className: 'wl-nav-chapter-sub' }, `${ch.time && ch.time.label ? excerpt(ch.time.label, 14) : '时间未定'}${ch.content ? ` · ${wordCount(ch.content)} 字` : ' · 无正文'}`))))
     const chapterArea = collapsed ? null : (chs.length === 0
       ? h('div', { className: 'wl-nav-chapters-empty' }, '还没有章节。', h('button', { type: 'button', className: 'wl-linkbtn', onClick: () => requestCreateChapter(s.id) }, '写第一章'))
@@ -334,6 +334,17 @@ function StoryWorkshopPage() {
       !chapterPeople.length && !chapterInspirations.length ? h('small',null,'可在右栏「资料」关联人物和灵感。') : null) : null)
 
   /* ------------------------------ chapter workspace --------------------------- */
+  const changes=selectedChapter?.timelineReview||[]
+  const promptTimeline=()=>{
+    const pos=ink.captureSelection()
+    if(!pos||pos.a===pos.b){toast('请先在正文中选中需要调整的段落','info');ink.field.current?.focus();return}
+    ink.openAssistant('请根据最新事件调整选段，只改有冲突的地方，保留倒叙和人物口吻。以下是事件记录：'+changes.map(c=>'原：'+c.before+'；现：'+c.after).join('\n'))
+    Drawer(true);Nav(narrow?false:navOverride)
+  }
+  const acknowledge=async()=>{
+    try{applyResult(await api('timeline.ack',{worldId:world.id,chapterId:selectedChapter.id,revision:selectedChapter.timelineRevision}))}
+    catch(e){toast(e.message,'error')}
+  }
   const chapterEditor = selectedChapter && chDraft ? h('section', { className: cls('wl-ch-editor', 'ink-desk', ink.focused && 'is-focused') },
     h('div', { className: 'wl-ch-editor-body' },
       h('section', { className:'wl-ch-main', 'aria-label':'章节文稿区' },
@@ -344,6 +355,12 @@ function StoryWorkshopPage() {
         h('div',{className:'ink-manuscript-mode','aria-label':'正文与草稿切换'},
           ink.modeTools,
           h('button',{type:'button',className:'ink-button ink-primary',onClick:saveCurrent,disabled:saving||ink.busy||!editDirty,title:'Ctrl/⌘ + Enter'},(saving||ink.busy)?'保存中…':ink.working?'保存草稿':'保存正文')),
+        changes.length>0&&h('details',{className:'loom-tl-review',style:{background:'#fff4dc',color:'#684116',padding:'6px 12px',fontSize:13,maxHeight:'32%',overflow:'auto',flexShrink:0}},
+          h('summary',{style:{cursor:'pointer'}},'时间线有变动 · 正文待复核（'+changes.length+'）'),
+          changes.map(x=>h('div',{key:x.key,style:{overflowWrap:'anywhere',margin:'6px 0'}},h('b',null,x.scope),h('div',null,'原：'+x.before),h('div',null,'现：'+x.after))),
+          h('div',null,'正文未自动修改。可手动修订，或先选中正文，再交给共创助手。'),
+          h(Btn,{size:'sm',disabled:ink.working,onMouseDown:e=>e.preventDefault(),onClick:promptTimeline},'带入选段改写'),
+          h(Btn,{size:'sm',disabled:editDirty||saving||ink.busy,onClick:acknowledge},'已核对')),
         h('div',{className:'ink-paper-scroll',ref:paper},
           selection&&h('button',{className:'loom-selection',onMouseDown:e=>e.preventDefault(),onClick:co},'选段共创'),
           ink.diff,

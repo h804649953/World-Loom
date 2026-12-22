@@ -148,7 +148,7 @@ function useWritingDesk(app, ch, d, setDraft, baseline, resetDraft, mainDirty) {
     main ? ('已写 ' + done.length + ' / ' + line.length + ' 章' + (done.at(-1) ? (' · 最近《' + done.at(-1).title + '》') : '')) : '可从左侧新建主线。',
     d?.threads ? h('div', null, '当前章未回收：' + d.threads) : null,
     main?.description ? h('div', null, main.description) : null)
-  const openAssistant = () => { selection.current = captureSelection(); setSelectionNonce(n=>n+1); setSide('共创'); focus(false) }
+  const openAssistant = (timelineNote) => { selection.current = captureSelection(); if(selection.current&&typeof timelineNote==='string')selection.current.timelineNote=timelineNote; setSelectionNonce(n=>n+1); setSide('共创'); focus(false) }
   const toolbar = ch && h('div', { className:'ink-tools ink-editor-toolbar' },
     btn('存为草稿', savePaper, effectiveBusy),
     btn('草稿箱 · ' + (ch.manuscripts || []).length, () => {setSide('版本');focus(false)}),

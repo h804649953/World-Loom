@@ -559,7 +559,7 @@ function StagePage() {
   const reorderTimelineEvents = async (ids) => {
     try {
       const res = await api('event.reorder', { worldId: world.id, ids })
-      applyResult(res); toast('事件顺序已调整；章节的叙述顺序不受影响（Ctrl+Z 可撤回）', 'success')
+      applyResult(res); toast(res.state?.worlds?.find(w=>w.id===world.id)?.chapters?.some(ch=>ch.timelineReview?.length)?'事件顺序已调整 · 请到故事工坊复核正文（Ctrl+Z 撤回）':'事件顺序已调整（Ctrl+Z 撤回）', 'success')
     } catch (err) { toast(err.message, 'error') }
   }
   const openEventAt = (eventId) => {

@@ -115,7 +115,16 @@ function InkAssistant({chapter,field,text,write,store,w,d,working,takeSelection,
   if(busy)return
   Pending(null);O(x);R('');P([]);A('');B('就绪');Ignore([]);Fix(null);Usage('')
  }
- useEffect(()=>{if(!open||busy)return
+ useEffect(()=>{if(!open)return
+  if(last.current!==selectionNonce && takeSelection()?.timelineNote){
+    last.current=selectionNonce
+    if(busy){app.toast('请等当前生成完成再核对时间线','info');return}
+    const {timelineNote,...origin}=takeSelection()
+    startNew('改写')
+    loadSlot('改写',{origin,note:timelineNote})
+    return
+  }
+  if(busy)return
   if(last.current!==selectionNonce){last.current=selectionNonce;capture(takeSelection()||snap());if(mode==='改写'&&!takeSelection()?.a&& !takeSelection()?.b)switchMode('讨论')}
   else if(!origin&&!result)O(snap())
  },[open,selectionNonce])
